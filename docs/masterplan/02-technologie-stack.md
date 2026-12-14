@@ -6,9 +6,9 @@ Versionen und Lizenzen sind am 18.11.2026 gegen Primärquellen geprüft. Die vol
 
 | Bereich | Entscheidung | Stand | Begründung in einem Satz |
 |---|---|---|---|
-| Laufzeit | .NET 10 (LTS) | 10.0.15 | .NET 11 ist seit dem 10.11.2026 verfügbar, endet aber am selben Tag wie .NET 10 (14.11.2028), und der PostgreSQL-Provider für EF Core 11 ist noch nicht freigegeben. |
+| Laufzeit | .NET 10 (LTS) | 10.0.16 | .NET 11 ist seit dem 10.11.2026 verfügbar, endet aber am selben Tag wie .NET 10 (14.11.2028), und der PostgreSQL-Provider für EF Core 11 ist noch nicht freigegeben. |
 | API | ASP.NET Core Minimal APIs, eingebautes OpenAPI 3.1, eingebaute Validierung | 10.0 | Keine Zusatzbibliothek nötig; Problem Details und Server-Sent Events sind enthalten. |
-| Datenzugriff | EF Core 10 mit Npgsql | 10.0.15 / 10.0.3 | Benannte Abfragefilter für Mandanten, JSON-Abbildung, UUIDv7. |
+| Datenzugriff | EF Core 10 mit Npgsql | 10.0.16 / 10.0.3 | Benannte Abfragefilter für Mandanten, JSON-Abbildung, UUIDv7. |
 | Datenbank | PostgreSQL 18 | 18.7 | Aktuelle Hauptversion, gepflegt bis 2030; `uuidv7()` nativ. |
 | Hintergrundjobs | eigene Job-Tabelle mit `SKIP LOCKED`, Cron-Auswertung mit Cronos | Cronos 0.13 | Transaktionale Einreihung und Abrufsteuerung als Fachzustand (2.2). |
 | KI | Microsoft.Extensions.AI, Anbieter per Konfiguration | 11.0.0 | Eine Abstraktion für lokale und gehostete Modelle, strukturierte Ausgabe eingebaut (2.3). |

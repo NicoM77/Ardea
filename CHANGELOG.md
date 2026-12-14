@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.3](https://github.com/NicoM77/Ardea/compare/v0.1.2...v0.1.3) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump ASP.NET Core and EF Core to 10.0.16 for GHSA-47j5-f64q-w7xc ([4eee6f6](https://github.com/NicoM77/Ardea/commit/4eee6f6c0b853aef3098af6be8007ef3d20ca823))
+* **deps:** bump ASP.NET Core and EF Core to 10.0.16 for GHSA-47j5-f64q-w7xc ([#198](https://github.com/NicoM77/Ardea/issues/198)) ([b24c8d1](https://github.com/NicoM77/Ardea/commit/b24c8d1c90c92fa2b1dd63ec73d1935725ad2ea1))
+* **intel:** normalise and merge safely when jobs overlap ([cf2e52f](https://github.com/NicoM77/Ardea/commit/cf2e52f4b7272e3f7cb49b916c374a63f8a41523))
+* **intel:** normalise and merge safely when jobs overlap ([#178](https://github.com/NicoM77/Ardea/issues/178)) ([c61c14f](https://github.com/NicoM77/Ardea/commit/c61c14fd1934a8a5150f4f74fa4459187de72406))
+* **intel:** treat an over-long versionType as an unknown scheme ([e8a49d1](https://github.com/NicoM77/Ardea/commit/e8a49d1cb2e141ea57b5417712f0f652b8e6e9e1))
+* **intel:** treat an over-long versionType as an unknown scheme ([#179](https://github.com/NicoM77/Ardea/issues/179)) ([901ed66](https://github.com/NicoM77/Ardea/commit/901ed66823ad5b6d8d6aead45fce8ff0ee2cb254))
+
 ## [0.1.2](https://github.com/NicoM77/Ardea/compare/v0.1.1...v0.1.2) (2026-11-20)
 
 

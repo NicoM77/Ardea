@@ -16,11 +16,11 @@
   },
   "packageManager": "npm@11.19.1",
   "dependencies": {
-    "@astrojs/starlight": "0.43.2",
-    "@fontsource/ibm-plex-mono": "5.3.0",
-    "@fontsource/ibm-plex-sans": "5.3.0",
-    "astro": "7.4.14",
-    "starlight-openapi": "0.27.2",
+    "@astrojs/starlight": "0.43.4",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "astro": "7.5.3",
+    "starlight-openapi": "0.27.3",
     "ultrahtml": "1.7.0"
   },
   "devDependencies": {
